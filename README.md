@@ -38,22 +38,22 @@ Total: **1,573,513** lines of code across **7800** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,440 · **Forks**: 1,106 · **Open issues**: 1,266 · **Contributors**: 292
+- **Stars**: 8,478 · **Forks**: 1,110 · **Open issues**: 1,267 · **Contributors**: 292
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 4823 · **Open PRs**: 271 · **Closed issues**: 1069 · **Open issues**: 197 · **Commits**: 4858
+- **Releases**: 81 · **Merged PRs**: 4823 · **Open PRs**: 274 · **Closed issues**: 1069 · **Open issues**: 198 · **Commits**: 4858
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 4 | 1034 | 133 | 195 | 95 | 1089 |
-| last60d | 2026-10-03 | 10 | 2557 | 212 | 615 | 168 | 2591 |
-| 90d | 2026-09-03 | 16 | 3242 | 241 | 751 | 184 | 3256 |
-| last180d | 2026-06-05 | 50 | 4539 | 268 | 1019 | 192 | 4498 |
-| 360d | 2025-12-07 | 81 | 4823 | 271 | 1069 | 197 | 4845 |
-| last720d | 2024-12-12 | 81 | 4823 | 271 | 1069 | 197 | 4858 |
+| 30d | 2026-11-04 | 3 | 1024 | 134 | 189 | 93 | 1089 |
+| last60d | 2026-10-05 | 9 | 2551 | 213 | 614 | 167 | 2591 |
+| 90d | 2026-09-05 | 16 | 3215 | 243 | 743 | 185 | 3256 |
+| last180d | 2026-06-07 | 49 | 4510 | 271 | 1018 | 193 | 4498 |
+| 360d | 2025-12-09 | 81 | 4823 | 274 | 1069 | 198 | 4845 |
+| last720d | 2024-12-14 | 81 | 4823 | 274 | 1069 | 198 | 4858 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:02:36Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:36:23Z._
