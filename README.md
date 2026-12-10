@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.
+Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 
 [![x-cmd/install — repowise Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/repowise.svg)](https://x-cmd.com/install/repowise)
 
@@ -14,15 +14,15 @@ x install repowise
 
 ## Code insight
 
-Total: **1,690,027** lines of code across **8084** files in the top 5 languages.
+Total: **1,693,633** lines of code across **8104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,324,072 | 79,467 | 245,700 | 5771 |
-| Tsx | 165,542 | 17,866 | 13,180 | 1158 |
-| Json | 102,552 | 0 | 2 | 250 |
-| TypeScript | 83,486 | 18,208 | 9,434 | 877 |
-| Scheme | 3,327 | 1,949 | 731 | 28 |
+| Python | 1,328,068 | 79,671 | 246,486 | 5783 |
+| Tsx | 166,039 | 17,944 | 13,218 | 1160 |
+| Json | 101,260 | 0 | 2 | 250 |
+| TypeScript | 83,880 | 18,308 | 9,482 | 883 |
+| Scheme | 3,336 | 1,954 | 732 | 28 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,690,027** lines of code across **8084** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.63.0` (2026-12-02)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 8,567 · **Forks**: 1,165 · **Open issues**: 1,361 · **Contributors**: 330
+- **Stars**: 8,576 · **Forks**: 1,172 · **Open issues**: 1,373 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 5181 · **Open PRs**: 242 · **Closed issues**: 1159 · **Open issues**: 202 · **Commits**: 5216
+- **Releases**: 81 · **Merged PRs**: 5228 · **Open PRs**: 227 · **Closed issues**: 1181 · **Open issues**: 192 · **Commits**: 5263
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 1316 | 102 | 237 | 94 | 1260 |
-| last60d | 2026-10-10 | 9 | 2697 | 175 | 615 | 158 | 2610 |
-| 90d | 2026-09-10 | 15 | 3549 | 209 | 822 | 186 | 3560 |
-| last180d | 2026-06-12 | 47 | 4839 | 239 | 1094 | 197 | 4825 |
-| 360d | 2025-12-14 | 81 | 5181 | 242 | 1159 | 202 | 5203 |
-| last720d | 2024-12-19 | 81 | 5181 | 242 | 1159 | 202 | 5216 |
+| 30d | 2026-11-10 | 3 | 1312 | 90 | 251 | 85 | 1307 |
+| last60d | 2026-10-11 | 9 | 2634 | 160 | 600 | 142 | 2657 |
+| 90d | 2026-09-11 | 15 | 3577 | 184 | 843 | 176 | 3607 |
+| last180d | 2026-06-13 | 47 | 4880 | 224 | 1115 | 187 | 4872 |
+| 360d | 2025-12-15 | 81 | 5228 | 227 | 1181 | 192 | 5250 |
+| last720d | 2024-12-20 | 81 | 5228 | 227 | 1181 | 192 | 5263 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:12:16Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:44:51Z._

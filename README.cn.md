@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.
+Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 
 [![x-cmd/install — repowise Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/repowise.svg?lang=zh)](https://x-cmd.com/install/repowise)
 
@@ -14,15 +14,15 @@ x install repowise
 
 ## 代码洞察
 
-合计: **1,690,027** 行代码（覆盖前 5 种语言、共 **8084** 个文件）。
+合计: **1,693,633** 行代码（覆盖前 5 种语言、共 **8104** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 1,324,072 | 79,467 | 245,700 | 5771 |
-| Tsx | 165,542 | 17,866 | 13,180 | 1158 |
-| Json | 102,552 | 0 | 2 | 250 |
-| TypeScript | 83,486 | 18,208 | 9,434 | 877 |
-| Scheme | 3,327 | 1,949 | 731 | 28 |
+| Python | 1,328,068 | 79,671 | 246,486 | 5783 |
+| Tsx | 166,039 | 17,944 | 13,218 | 1160 |
+| Json | 101,260 | 0 | 2 | 250 |
+| TypeScript | 83,880 | 18,308 | 9,482 | 883 |
+| Scheme | 3,336 | 1,954 | 732 | 28 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install repowise
 ## 发布
 
 - **最新版本**: `v0.63.0` (2026-12-02)
-- **最近提交**: 2026-12-09
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 8,567 · **Fork**: 1,165 · **开放 issue**: 1,361 · **贡献者**: 330
+- **Star**: 8,576 · **Fork**: 1,172 · **开放 issue**: 1,373 · **贡献者**: 336
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 5181 · **开放 PR**: 242 · **已关闭 issue**: 1159 · **开放 issue**: 202 · **提交数**: 5216
+- **发布数**: 81 · **已合并 PR**: 5228 · **开放 PR**: 227 · **已关闭 issue**: 1181 · **开放 issue**: 192 · **提交数**: 5263
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 1316 | 102 | 237 | 94 | 1260 |
-| last60d | 2026-10-10 | 9 | 2697 | 175 | 615 | 158 | 2610 |
-| 90d | 2026-09-10 | 15 | 3549 | 209 | 822 | 186 | 3560 |
-| last180d | 2026-06-12 | 47 | 4839 | 239 | 1094 | 197 | 4825 |
-| 360d | 2025-12-14 | 81 | 5181 | 242 | 1159 | 202 | 5203 |
-| last720d | 2024-12-19 | 81 | 5181 | 242 | 1159 | 202 | 5216 |
+| 30d | 2026-11-10 | 3 | 1312 | 90 | 251 | 85 | 1307 |
+| last60d | 2026-10-11 | 9 | 2634 | 160 | 600 | 142 | 2657 |
+| 90d | 2026-09-11 | 15 | 3577 | 184 | 843 | 176 | 3607 |
+| last180d | 2026-06-13 | 47 | 4880 | 224 | 1115 | 187 | 4872 |
+| 360d | 2025-12-15 | 81 | 5228 | 227 | 1181 | 192 | 5250 |
+| last720d | 2024-12-20 | 81 | 5228 | 227 | 1181 | 192 | 5263 |
 
 ## Release 资产
 
@@ -73,4 +73,4 @@ repowise 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T13:12:18Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T15:44:53Z._
