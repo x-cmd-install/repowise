@@ -14,13 +14,13 @@ x install repowise
 
 ## 代码洞察
 
-合计: **1,693,633** 行代码（覆盖前 5 种语言、共 **8104** 个文件）。
+合计: **1,695,823** 行代码（覆盖前 5 种语言、共 **8110** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 1,328,068 | 79,671 | 246,486 | 5783 |
-| Tsx | 166,039 | 17,944 | 13,218 | 1160 |
-| Json | 101,260 | 0 | 2 | 250 |
+| Python | 1,330,092 | 79,751 | 246,883 | 5789 |
+| Tsx | 166,185 | 17,956 | 13,226 | 1160 |
+| Json | 101,280 | 0 | 2 | 250 |
 | TypeScript | 83,880 | 18,308 | 9,482 | 883 |
 | Scheme | 3,336 | 1,954 | 732 | 28 |
 
@@ -32,37 +32,38 @@ x install repowise
 
 ## 发布
 
-- **最新版本**: `v0.63.0` (2026-12-02)
-- **最近提交**: 2026-12-10
-- **Release 含资产**: 4 个
+- **最新版本**: `v0.64.1` (2026-12-11)
+- **最近提交**: 2026-12-11
+- **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 8,576 · **Fork**: 1,172 · **开放 issue**: 1,373 · **贡献者**: 336
+- **Star**: 8,589 · **Fork**: 1,179 · **开放 issue**: 1,382 · **贡献者**: 337
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 5228 · **开放 PR**: 227 · **已关闭 issue**: 1181 · **开放 issue**: 192 · **提交数**: 5263
+- **发布数**: 83 · **已合并 PR**: 5237 · **开放 PR**: 237 · **已关闭 issue**: 1184 · **开放 issue**: 198 · **提交数**: 5272
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 1312 | 90 | 251 | 85 | 1307 |
-| last60d | 2026-10-11 | 9 | 2634 | 160 | 600 | 142 | 2657 |
-| 90d | 2026-09-11 | 15 | 3577 | 184 | 843 | 176 | 3607 |
-| last180d | 2026-06-13 | 47 | 4880 | 224 | 1115 | 187 | 4872 |
-| 360d | 2025-12-15 | 81 | 5228 | 227 | 1181 | 192 | 5250 |
-| last720d | 2024-12-20 | 81 | 5228 | 227 | 1181 | 192 | 5263 |
+| 30d | 2026-11-11 | 5 | 1284 | 100 | 239 | 91 | 1316 |
+| last60d | 2026-10-12 | 11 | 2633 | 168 | 600 | 147 | 2666 |
+| 90d | 2026-09-12 | 16 | 3581 | 193 | 845 | 181 | 3616 |
+| last180d | 2026-06-14 | 48 | 4883 | 234 | 1114 | 192 | 4881 |
+| 360d | 2025-12-16 | 83 | 5237 | 237 | 1184 | 198 | 5259 |
+| last720d | 2024-12-21 | 83 | 5237 | 237 | 1184 | 198 | 5272 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/openapi.json) | 1.4 MiB | `other` |
-| [repowise-0.63.0-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-0.63.0-py3-none-any.whl) | 10.4 MiB | `other` |
-| [repowise-0.63.0.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-0.63.0.tar.gz) | 8.8 MiB | `native/unknown` |
-| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-web.tar.gz) | 37.4 MiB | `native/unknown` |
+| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/openapi.json) | 1.5 MiB | `other` |
+| [repowise-0.64.1-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1-py3-none-any.whl) | 11.2 MiB | `other` |
+| [repowise-0.64.1.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1.tar.gz) | 9.6 MiB | `native/unknown` |
+| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-web.tar.gz) | 37.6 MiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/SHA256SUMS) | 274 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +74,4 @@ repowise 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:44:53Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:49:42Z._

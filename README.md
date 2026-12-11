@@ -14,13 +14,13 @@ x install repowise
 
 ## Code insight
 
-Total: **1,693,633** lines of code across **8104** files in the top 5 languages.
+Total: **1,695,823** lines of code across **8110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,328,068 | 79,671 | 246,486 | 5783 |
-| Tsx | 166,039 | 17,944 | 13,218 | 1160 |
-| Json | 101,260 | 0 | 2 | 250 |
+| Python | 1,330,092 | 79,751 | 246,883 | 5789 |
+| Tsx | 166,185 | 17,956 | 13,226 | 1160 |
+| Json | 101,280 | 0 | 2 | 250 |
 | TypeScript | 83,880 | 18,308 | 9,482 | 883 |
 | Scheme | 3,336 | 1,954 | 732 | 28 |
 
@@ -32,37 +32,38 @@ Total: **1,693,633** lines of code across **8104** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.63.0` (2026-12-02)
-- **Last commit**: 2026-12-10
-- **Assets in release**: 4
+- **Latest**: `v0.64.1` (2026-12-11)
+- **Last commit**: 2026-12-11
+- **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 8,576 · **Forks**: 1,172 · **Open issues**: 1,373 · **Contributors**: 336
+- **Stars**: 8,589 · **Forks**: 1,179 · **Open issues**: 1,382 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 5228 · **Open PRs**: 227 · **Closed issues**: 1181 · **Open issues**: 192 · **Commits**: 5263
+- **Releases**: 83 · **Merged PRs**: 5237 · **Open PRs**: 237 · **Closed issues**: 1184 · **Open issues**: 198 · **Commits**: 5272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 1312 | 90 | 251 | 85 | 1307 |
-| last60d | 2026-10-11 | 9 | 2634 | 160 | 600 | 142 | 2657 |
-| 90d | 2026-09-11 | 15 | 3577 | 184 | 843 | 176 | 3607 |
-| last180d | 2026-06-13 | 47 | 4880 | 224 | 1115 | 187 | 4872 |
-| 360d | 2025-12-15 | 81 | 5228 | 227 | 1181 | 192 | 5250 |
-| last720d | 2024-12-20 | 81 | 5228 | 227 | 1181 | 192 | 5263 |
+| 30d | 2026-11-11 | 5 | 1284 | 100 | 239 | 91 | 1316 |
+| last60d | 2026-10-12 | 11 | 2633 | 168 | 600 | 147 | 2666 |
+| 90d | 2026-09-12 | 16 | 3581 | 193 | 845 | 181 | 3616 |
+| last180d | 2026-06-14 | 48 | 4883 | 234 | 1114 | 192 | 4881 |
+| 360d | 2025-12-16 | 83 | 5237 | 237 | 1184 | 198 | 5259 |
+| last720d | 2024-12-21 | 83 | 5237 | 237 | 1184 | 198 | 5272 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/openapi.json) | 1.4 MiB | `other` |
-| [repowise-0.63.0-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-0.63.0-py3-none-any.whl) | 10.4 MiB | `other` |
-| [repowise-0.63.0.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-0.63.0.tar.gz) | 8.8 MiB | `native/unknown` |
-| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.63.0/repowise-web.tar.gz) | 37.4 MiB | `native/unknown` |
+| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/openapi.json) | 1.5 MiB | `other` |
+| [repowise-0.64.1-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1-py3-none-any.whl) | 11.2 MiB | `other` |
+| [repowise-0.64.1.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1.tar.gz) | 9.6 MiB | `native/unknown` |
+| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-web.tar.gz) | 37.6 MiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/SHA256SUMS) | 274 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:44:51Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:49:40Z._
