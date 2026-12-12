@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1530316,
       "digest": "sha256:3944e1a4ece0dab3221bcfb5597f2117593655ba5409a784dc654b9e8339b72e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T14:27:58Z",
       "updated_at": "2026-12-11T14:27:59Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.64.1/openapi.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11756360,
       "digest": "sha256:b64fab29f2023c42e013ec84995bf4603b100be2d240057d3d1d70f887154a93",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T14:27:47Z",
       "updated_at": "2026-12-11T14:27:48Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10035331,
       "digest": "sha256:11d388744ae54860c84293ce3d23f32a2c4fcef29b11a69df7d539a39907ad9e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T14:27:47Z",
       "updated_at": "2026-12-11T14:27:48Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 39437242,
       "digest": "sha256:bc7839d66ecc64a7c504d2e95d9639d26143d6abfe094d47510ee9d21036723b",
-      "download_count": 4,
+      "download_count": 28,
       "created_at": "2026-12-11T14:27:47Z",
       "updated_at": "2026-12-11T14:27:49Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-web.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 274,
       "digest": "sha256:4782be89a182db3774aa6bfba062a8da4aa0278bd08fbfe7833a7fbf3e81785b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T14:27:47Z",
       "updated_at": "2026-12-11T14:27:47Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.64.1/SHA256SUMS"
