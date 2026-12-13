@@ -38,22 +38,22 @@ Total: **1,695,995** lines of code across **8110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,590 · **Forks**: 1,181 · **Open issues**: 1,384 · **Contributors**: 337
+- **Stars**: 8,599 · **Forks**: 1,183 · **Open issues**: 1,388 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 5238 · **Open PRs**: 249 · **Closed issues**: 1184 · **Open issues**: 200 · **Commits**: 5273
+- **Releases**: 83 · **Merged PRs**: 5238 · **Open PRs**: 257 · **Closed issues**: 1184 · **Open issues**: 204 · **Commits**: 5273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 1222 | 111 | 236 | 93 | 1317 |
-| last60d | 2026-10-13 | 10 | 2557 | 179 | 582 | 149 | 2667 |
-| 90d | 2026-09-13 | 16 | 3574 | 205 | 845 | 183 | 3617 |
-| last180d | 2026-06-15 | 48 | 4882 | 246 | 1112 | 194 | 4882 |
-| 360d | 2025-12-17 | 83 | 5238 | 249 | 1184 | 200 | 5260 |
-| last720d | 2024-12-22 | 83 | 5238 | 249 | 1184 | 200 | 5273 |
+| 30d | 2026-11-13 | 5 | 1170 | 114 | 228 | 96 | 1024 |
+| last60d | 2026-10-14 | 10 | 2452 | 186 | 560 | 150 | 2159 |
+| 90d | 2026-09-14 | 16 | 3568 | 213 | 845 | 187 | 3458 |
+| last180d | 2026-06-16 | 48 | 4875 | 254 | 1111 | 198 | 4811 |
+| 360d | 2025-12-18 | 83 | 5238 | 257 | 1184 | 204 | 5260 |
+| last720d | 2024-12-23 | 83 | 5238 | 257 | 1184 | 204 | 5273 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:16:58Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:03:44Z._
