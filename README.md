@@ -38,22 +38,22 @@ Total: **1,695,995** lines of code across **8110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,602 · **Forks**: 1,183 · **Open issues**: 1,388 · **Contributors**: 337
+- **Stars**: 8,611 · **Forks**: 1,181 · **Open issues**: 1,390 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 5238 · **Open PRs**: 257 · **Closed issues**: 1184 · **Open issues**: 204 · **Commits**: 5273
+- **Releases**: 83 · **Merged PRs**: 5238 · **Open PRs**: 265 · **Closed issues**: 1184 · **Open issues**: 206 · **Commits**: 5273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 4 | 1167 | 113 | 223 | 94 | 1024 |
-| last60d | 2026-10-15 | 10 | 2373 | 181 | 520 | 145 | 2159 |
-| 90d | 2026-09-15 | 16 | 3561 | 213 | 845 | 187 | 3458 |
-| last180d | 2026-06-17 | 47 | 4875 | 254 | 1111 | 198 | 4811 |
-| 360d | 2025-12-19 | 83 | 5238 | 257 | 1184 | 204 | 5260 |
-| last720d | 2024-12-24 | 83 | 5238 | 257 | 1184 | 204 | 5273 |
+| 30d | 2026-11-15 | 4 | 1154 | 120 | 221 | 95 | 1024 |
+| last60d | 2026-10-16 | 9 | 2367 | 187 | 511 | 146 | 2159 |
+| 90d | 2026-09-16 | 16 | 3541 | 221 | 841 | 187 | 3458 |
+| last180d | 2026-06-18 | 47 | 4873 | 262 | 1110 | 200 | 4811 |
+| 360d | 2025-12-20 | 83 | 5238 | 265 | 1184 | 206 | 5260 |
+| last720d | 2024-12-25 | 83 | 5238 | 265 | 1184 | 206 | 5273 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:12:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:48:46Z._
