@@ -14,14 +14,14 @@ x install repowise
 
 ## Code insight
 
-Total: **1,764,805** lines of code across **8276** files in the top 5 languages.
+Total: **1,776,963** lines of code across **8309** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,391,980 | 82,730 | 258,169 | 5920 |
-| Tsx | 168,982 | 18,310 | 13,450 | 1175 |
-| Json | 104,004 | 0 | 2 | 256 |
-| TypeScript | 85,083 | 18,615 | 9,617 | 897 |
+| Python | 1,399,710 | 83,330 | 259,536 | 5933 |
+| Tsx | 172,126 | 18,750 | 13,650 | 1186 |
+| Json | 104,763 | 0 | 2 | 257 |
+| TypeScript | 85,608 | 18,764 | 9,674 | 905 |
 | Scheme | 3,396 | 1,977 | 739 | 28 |
 
 ## Source
@@ -32,38 +32,38 @@ Total: **1,764,805** lines of code across **8276** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.64.1` (2026-12-11)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.65.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 8,662 · **Forks**: 1,226 · **Open issues**: 1,484 · **Contributors**: 371
+- **Stars**: 8,671 · **Forks**: 1,247 · **Open issues**: 1,511 · **Contributors**: 373
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 5508 · **Open PRs**: 233 · **Closed issues**: 1292 · **Open issues**: 192 · **Commits**: 5543
+- **Releases**: 84 · **Merged PRs**: 5552 · **Open PRs**: 276 · **Closed issues**: 1297 · **Open issues**: 214 · **Commits**: 5587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 1079 | 115 | 239 | 90 | 963 |
-| last60d | 2026-10-22 | 8 | 2303 | 162 | 550 | 131 | 2104 |
-| 90d | 2026-09-22 | 14 | 3682 | 190 | 909 | 169 | 3616 |
-| last180d | 2026-06-24 | 44 | 5061 | 230 | 1216 | 186 | 5033 |
-| 360d | 2025-12-26 | 83 | 5508 | 233 | 1292 | 192 | 5530 |
-| last720d | 2024-12-31 | 83 | 5508 | 233 | 1292 | 192 | 5543 |
+| 30d | 2026-11-22 | 5 | 1085 | 157 | 243 | 111 | 1007 |
+| last60d | 2026-10-23 | 9 | 2245 | 202 | 506 | 144 | 2148 |
+| 90d | 2026-09-23 | 15 | 3690 | 233 | 912 | 191 | 3660 |
+| last180d | 2026-06-25 | 45 | 5092 | 273 | 1220 | 208 | 5077 |
+| 360d | 2025-12-27 | 84 | 5552 | 276 | 1297 | 214 | 5574 |
+| last720d | 2025-01-01 | 84 | 5552 | 276 | 1297 | 214 | 5587 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/openapi.json) | 1.5 MiB | `other` |
-| [repowise-0.64.1-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1-py3-none-any.whl) | 11.2 MiB | `other` |
-| [repowise-0.64.1.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-0.64.1.tar.gz) | 9.6 MiB | `native/unknown` |
-| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/repowise-web.tar.gz) | 37.6 MiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/repowise-dev/repowise/releases/download/v0.64.1/SHA256SUMS) | 274 B | `other` |
+| [openapi.json](https://github.com/repowise-dev/repowise/releases/download/v0.65.0/openapi.json) | 1.5 MiB | `other` |
+| [repowise-0.65.0-py3-none-any.whl](https://github.com/repowise-dev/repowise/releases/download/v0.65.0/repowise-0.65.0-py3-none-any.whl) | 12.2 MiB | `other` |
+| [repowise-0.65.0.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.65.0/repowise-0.65.0.tar.gz) | 10.6 MiB | `native/unknown` |
+| [repowise-web.tar.gz](https://github.com/repowise-dev/repowise/releases/download/v0.65.0/repowise-web.tar.gz) | 37.7 MiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/repowise-dev/repowise/releases/download/v0.65.0/SHA256SUMS) | 274 B | `other` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:25:23Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:38:57Z._
