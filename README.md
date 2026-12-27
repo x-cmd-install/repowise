@@ -14,14 +14,14 @@ x install repowise
 
 ## Code insight
 
-Total: **1,898,945** lines of code across **8731** files in the top 5 languages.
+Total: **1,911,845** lines of code across **8781** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,518,921 | 86,895 | 280,681 | 6348 |
-| Tsx | 171,023 | 18,321 | 13,661 | 1195 |
-| Json | 105,804 | 0 | 2 | 260 |
-| TypeScript | 84,558 | 18,439 | 9,544 | 900 |
+| Python | 1,530,901 | 87,244 | 283,065 | 6380 |
+| Tsx | 170,084 | 17,924 | 13,707 | 1202 |
+| Json | 106,788 | 0 | 2 | 260 |
+| TypeScript | 85,432 | 18,596 | 9,689 | 911 |
 | Scheme | 3,469 | 1,962 | 748 | 28 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,898,945** lines of code across **8731** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.65.0` (2026-12-22)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 8,693 · **Forks**: 1,295 · **Open issues**: 1,588 · **Contributors**: 382
+- **Stars**: 8,696 · **Forks**: 1,306 · **Open issues**: 1,606 · **Contributors**: 396
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 5931 · **Open PRs**: 385 · **Closed issues**: 1309 · **Open issues**: 279 · **Commits**: 5968
+- **Releases**: 84 · **Merged PRs**: 6042 · **Open PRs**: 357 · **Closed issues**: 1327 · **Open issues**: 279 · **Commits**: 6079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 1283 | 259 | 208 | 171 | 0 |
-| last60d | 2026-10-27 | 8 | 2429 | 307 | 480 | 211 | 0 |
-| 90d | 2026-09-27 | 14 | 3992 | 342 | 916 | 255 | 0 |
-| last180d | 2026-06-29 | 43 | 5456 | 382 | 1232 | 272 | 0 |
-| 360d | 2025-12-31 | 84 | 5931 | 385 | 1309 | 279 | 0 |
-| last720d | 2025-01-05 | 84 | 5931 | 385 | 1309 | 279 | 5968 |
+| 30d | 2026-11-27 | 4 | 1341 | 226 | 214 | 169 | 1219 |
+| last60d | 2026-10-28 | 8 | 2496 | 274 | 483 | 210 | 2308 |
+| 90d | 2026-09-28 | 14 | 4096 | 314 | 933 | 255 | 3812 |
+| last180d | 2026-06-30 | 43 | 5564 | 354 | 1249 | 272 | 5527 |
+| 360d | 2026-01-01 | 84 | 6042 | 357 | 1327 | 279 | 6064 |
+| last720d | 2025-01-06 | 84 | 6042 | 357 | 1327 | 279 | 6079 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:41:49Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:36:08Z._
