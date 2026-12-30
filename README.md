@@ -38,22 +38,22 @@ Total: **1,957,259** lines of code across **8904** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,715 · **Forks**: 1,312 · **Open issues**: 1,627 · **Contributors**: 435
+- **Stars**: 8,720 · **Forks**: 1,322 · **Open issues**: 1,647 · **Contributors**: 435
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 6247 · **Open PRs**: 372 · **Closed issues**: 1414 · **Open issues**: 213 · **Commits**: 6284
+- **Releases**: 85 · **Merged PRs**: 6247 · **Open PRs**: 396 · **Closed issues**: 1414 · **Open issues**: 233 · **Commits**: 6284
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 5 | 1404 | 245 | 276 | 104 | 1424 |
-| last60d | 2026-10-30 | 9 | 2583 | 290 | 538 | 145 | 2513 |
-| 90d | 2026-09-30 | 15 | 4175 | 327 | 1013 | 188 | 4017 |
-| last180d | 2026-07-02 | 44 | 5757 | 369 | 1331 | 206 | 5732 |
-| 360d | 2026-01-03 | 85 | 6247 | 372 | 1414 | 213 | 6269 |
-| last720d | 2025-01-08 | 85 | 6247 | 372 | 1414 | 213 | 6284 |
+| 30d | 2026-11-30 | 5 | 1382 | 270 | 273 | 124 | 1424 |
+| last60d | 2026-10-31 | 9 | 2508 | 314 | 536 | 164 | 2513 |
+| 90d | 2026-10-01 | 14 | 4119 | 350 | 993 | 207 | 4017 |
+| last180d | 2026-07-03 | 44 | 5747 | 393 | 1323 | 226 | 5732 |
+| 360d | 2026-01-04 | 85 | 6247 | 396 | 1414 | 233 | 6269 |
+| last720d | 2025-01-09 | 85 | 6247 | 396 | 1414 | 233 | 6284 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for repowise lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:08:41Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:21:41Z._
