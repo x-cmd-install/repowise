@@ -1,0 +1,323 @@
+about:
+  description: "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally."
+  license: AGPL-3.0
+  homepage: https://repowise.dev
+  head: d3c9ca2
+  archived: false
+  latestVersion: "v0.66.0"
+  latestRelease: "v0.66.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:23:12Z
+timeline:
+  created: 2026-03-23
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-28
+  lastRelease: 2026-12-28
+  lastPrerelease: 
+popularity:
+  star: 8741
+  watcher: 36
+  fork: 1344
+  release: 85
+  contributor: 450
+  pullRequest: 7436
+  issue: 1682
+language:
+  Python: 78628674
+  TypeScript: 11922262
+  Jinja: 86052
+  CSS: 58533
+  JavaScript: 39437
+  Shell: 24963
+  Dockerfile: 4876
+  Makefile: 4049
+  Mako: 671
+totalBytes: 90769517
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 1528
+    openPR: 290
+    closedIssue: 283
+    openIssue: 138
+    commit: 1620
+  last60d:
+    since: 2026-11-03
+    release: 7
+    mergedPR: 2626
+    openPR: 330
+    closedIssue: 537
+    openIssue: 175
+    commit: 2709
+  last90d:
+    since: 2026-10-04
+    release: 14
+    mergedPR: 4171
+    openPR: 371
+    closedIssue: 984
+    openIssue: 221
+    commit: 4213
+  last180d:
+    since: 2026-07-06
+    release: 42
+    mergedPR: 5923
+    openPR: 414
+    closedIssue: 1342
+    openIssue: 240
+    commit: 5928
+  last360d:
+    since: 2026-01-07
+    release: 85
+    mergedPR: 6443
+    openPR: 417
+    closedIssue: 1435
+    openIssue: 247
+    commit: 6465
+  last720d:
+    since: 2025-01-12
+    release: 85
+    mergedPR: 6443
+    openPR: 417
+    closedIssue: 1435
+    openIssue: 247
+    commit: 6480
+total:
+  release: 85
+  mergedPR: 6443
+  openPR: 417
+  closedIssue: 1435
+  openIssue: 247
+  commit: 6480
+---
+path: /home/runner/.x-repo/github.com/repowise-dev/repowise
+collectedAt: 2027-01-02T07:23:37Z
+loc:
+  Python:
+    code: 1600887
+    comments: 89358
+    blanks: 295504
+    files: 6610
+  Tsx:
+    code: 171561
+    comments: 17998
+    blanks: 13864
+    files: 1214
+  Json:
+    code: 106953
+    comments: 0
+    blanks: 2
+    files: 260
+  TypeScript:
+    code: 86012
+    comments: 18685
+    blanks: 9767
+    files: 919
+  Scheme:
+    code: 3468
+    comments: 1954
+    blanks: 746
+    files: 28
+  Java:
+    code: 2231
+    comments: 59
+    blanks: 217
+    files: 85
+  Kotlin:
+    code: 1788
+    comments: 15
+    blanks: 265
+    files: 47
+  CSharp:
+    code: 1702
+    comments: 40
+    blanks: 206
+    files: 38
+  Yaml:
+    code: 1617
+    comments: 191
+    blanks: 65
+    files: 34
+  Toml:
+    code: 1184
+    comments: 209
+    blanks: 218
+    files: 24
+  Rust:
+    code: 1083
+    comments: 33
+    blanks: 71
+    files: 9
+  Jinja2:
+    code: 1075
+    comments: 193
+    blanks: 179
+    files: 23
+  Swift:
+    code: 1042
+    comments: 23
+    blanks: 53
+    files: 5
+  JavaScript:
+    code: 1024
+    comments: 156
+    blanks: 126
+    files: 17
+  Php:
+    code: 750
+    comments: 1000
+    blanks: 131
+    files: 11
+  Go:
+    code: 678
+    comments: 85
+    blanks: 113
+    files: 20
+  Css:
+    code: 670
+    comments: 473
+    blanks: 131
+    files: 4
+  Sh:
+    code: 447
+    comments: 172
+    blanks: 68
+    files: 13
+  Ruby:
+    code: 445
+    comments: 11
+    blanks: 70
+    files: 33
+  VB6:
+    code: 394
+    comments: 0
+    blanks: 70
+    files: 7
+  Cpp:
+    code: 376
+    comments: 11
+    blanks: 83
+    files: 29
+  CHeader:
+    code: 341
+    comments: 7
+    blanks: 52
+    files: 22
+  Xml:
+    code: 260
+    comments: 1
+    blanks: 3
+    files: 11
+  Scala:
+    code: 221
+    comments: 16
+    blanks: 48
+    files: 6
+  Pascal:
+    code: 150
+    comments: 2
+    blanks: 31
+    files: 3
+  Dart:
+    code: 104
+    comments: 10
+    blanks: 23
+    files: 4
+  MsBuild:
+    code: 101
+    comments: 5
+    blanks: 7
+    files: 11
+  Dockerfile:
+    code: 97
+    comments: 48
+    blanks: 42
+    files: 3
+  CMake:
+    code: 96
+    comments: 2
+    blanks: 4
+    files: 20
+  Makefile:
+    code: 66
+    comments: 18
+    blanks: 33
+    files: 2
+  CppHeader:
+    code: 45
+    comments: 19
+    blanks: 19
+    files: 2
+  Hcl:
+    code: 35
+    comments: 0
+    blanks: 0
+    files: 1
+  Tcl:
+    code: 35
+    comments: 1
+    blanks: 3
+    files: 1
+  Ini:
+    code: 32
+    comments: 17
+    blanks: 14
+    files: 1
+  Perl:
+    code: 31
+    comments: 0
+    blanks: 4
+    files: 1
+  C:
+    code: 29
+    comments: 0
+    blanks: 7
+    files: 2
+  Lean:
+    code: 13
+    comments: 0
+    blanks: 7
+    files: 4
+  VisualStudioSolution:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 1
+  Zsh:
+    code: 6
+    comments: 4
+    blanks: 3
+    files: 1
+  Autoconf:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Automake:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Svg:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 48267
+    blanks: 12320
+    files: 241
+  Text:
+    code: 0
+    comments: 18812
+    blanks: 1374
+    files: 53
+total:
+  code: 1989596
+  comments: 198033
+  blanks: 336107
+  files: 9823
+---
+
+---

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1596916,
       "digest": "sha256:f5c5e9fea68a810705aa16e1916acd67b1b9354e5378de7d44a6cd03817d8871",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-28T17:42:24Z",
       "updated_at": "2026-12-28T17:42:26Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.66.0/openapi.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 39570276,
       "digest": "sha256:438558d834d125a3a89669eaa7f45f0a0af954ae33585e9a26730020c81c7fa0",
-      "download_count": 104,
+      "download_count": 158,
       "created_at": "2026-12-28T17:41:48Z",
       "updated_at": "2026-12-28T17:42:05Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.66.0/repowise-web.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 274,
       "digest": "sha256:c9705f1946c6ad560f4c633114839e4e156a9681c58e516cbdc43c1200fd6a6c",
-      "download_count": 79,
+      "download_count": 99,
       "created_at": "2026-12-28T17:41:48Z",
       "updated_at": "2026-12-28T17:41:49Z",
       "browser_download_url": "https://github.com/repowise-dev/repowise/releases/download/v0.66.0/SHA256SUMS"
